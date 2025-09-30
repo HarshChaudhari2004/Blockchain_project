@@ -100,7 +100,7 @@ Follow these steps to set up, compile, deploy, and connect the smart contract wi
 
 ## 📸 Screenshot
 
-> *(Add a screenshot of the DApp interface here if you have one.)*
+>
 
 ---
 
